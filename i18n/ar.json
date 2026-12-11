@@ -1,0 +1,9 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos): the": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site. The app's source is in": ".ddev.site. شيفرة التطبيق المصدرية في",
+  "` sets up webship-js with the step pack @webship-js/flutter-steps on such an app: its": "` يُعدّ webship-js مع حزمة الخطوات @webship-js/flutter-steps على تطبيق كهذا: خطواتها",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "served at https://": "ويُقدَّم على https://",
+  "the built app, with `bash cmd-flutter-project.sh": "التطبيق المبني، باستخدام `bash cmd-flutter-project.sh",
+  "Flutter": "Flutter"
+}
