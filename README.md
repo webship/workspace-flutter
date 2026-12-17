@@ -2,6 +2,10 @@
 
 # @webship.co/workspace-flutter
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-flutter) · [GitHub](https://github.com/webship/workspace-flutter) · [Issues](https://github.com/webship/workspace-flutter/issues) · [Releases](https://github.com/webship/workspace-flutter/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/flutter) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Flutter for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that builds a Flutter
 web app in a container of its own and serves the built app, the [Flutter step pack](https://github.com/webship/flutter-steps)
 wired into the testing setup of that app, and its AI items — two agents, a skill, a command and two prompts for
@@ -18,7 +22,7 @@ The workspace is container-based (DDEV by default): an app is a row like any oth
 listed under [What is different from a platform](#what-is-different-from-a-platform). The builder builds on DDEV by
 default, and with `--runtime` on Docker Compose, Podman or a Kubernetes cluster: see [Runtimes](#runtimes).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -27,6 +31,8 @@ bash core/scripts/plugins.sh --activate flutter --with-needs    # plugins.flutte
 bash core/scripts/plugins.sh --install flutter                  # the builder, functions, args, AI items
 bash core/scripts/plugins.sh --configure flutter                # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require flutter --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is idempotent.
 `--uninstall` removes what it placed; an AI item you edited stays.
@@ -91,6 +97,10 @@ The `workspacePlugin` block in `package.json` is the manifest the installer read
 | Recognised by | The project type | On DDEV a file the builder writes, `.ddev/config.flutter.yaml` (it also records where the app came from); on another runtime its claim, `platform: flutter` in the `x-webship` block of `compose.yaml` |
 | Accounts | WP-CLI | None of the workspace's: `--add-users` is taken and adds nothing |
 | Testing | The WordPress pack | The Flutter pack, which reads the app's accessibility tree |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
